@@ -35,7 +35,7 @@ export type Ui = {
     teaching: {
       title: string;
       subjectsTitle: string;
-      subjects: readonly [string, string, string, string, string, string];
+      subjects: readonly [string, string, string, string, string, string, string];
       responsibilitiesTitle: string;
       responsibilities: readonly [string, string, string, string];
     };

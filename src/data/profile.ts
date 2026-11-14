@@ -91,17 +91,17 @@ export type ExperienceFact = {
 
 export const experienceFacts: readonly ExperienceFact[] = [
   {
-    id: 'teaching',
-    organization: 'Universidad de los Andes',
-    periods: [{ kind: null, start: '2014-03', end: '2026-07' }],
-  },
-  {
     id: 'sharemaq',
     organization: 'ShareMaq Tech',
     periods: [
       { kind: 'part-time', start: '2024-12', end: '2026-07' },
       { kind: 'full-time', start: '2026-08', end: null },
     ],
+  },
+  {
+    id: 'teaching',
+    organization: 'Universidad de los Andes',
+    periods: [{ kind: null, start: '2014-03', end: '2026-07' }],
   },
 ];
 

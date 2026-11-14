@@ -48,6 +48,7 @@ export const ui = {
         'Pensamiento algorítmico aplicado (Python)',
         'Diseño de software (patrones de diseño)',
         'Python y bases de datos (Python, SQL, web scraping y APIs)',
+        'Estructura de Datos y Algoritmos (C++)',
       ],
       responsibilitiesTitle: 'Responsabilidades',
       responsibilities: [

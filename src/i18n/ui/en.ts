@@ -48,6 +48,7 @@ export const ui = {
         'Applied Algorithmic Thinking (Python)',
         'Software Design (design patterns)',
         'Python and Databases (Python, SQL, web scraping, and APIs)',
+        'Data Structures and Algorithms (C++)',
       ],
       responsibilitiesTitle: 'Responsibilities',
       responsibilities: [
