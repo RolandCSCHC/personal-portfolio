@@ -95,7 +95,7 @@ export const experienceFacts: readonly ExperienceFact[] = [
     organization: 'ShareMaq Tech',
     periods: [
       { kind: 'part-time', start: '2024-12', end: '2026-07' },
-      { kind: 'full-time', start: '2026-08', end: null },
+      { kind: 'full-time', start: '2026-08', end: '2026-11' },
     ],
   },
   {
